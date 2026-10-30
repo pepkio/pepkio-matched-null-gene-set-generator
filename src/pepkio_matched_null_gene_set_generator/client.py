@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """HTTP client for the Pepkio matched-null-gene-set-generator tool."""
 
 from __future__ import annotations

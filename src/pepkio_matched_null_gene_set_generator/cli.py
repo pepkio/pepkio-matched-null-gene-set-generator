@@ -1,3 +1,4 @@
+# SPDX-License-Identifier: MIT
 """Command-line interface for pepkio-matched-null-gene-set-generator."""
 
 from __future__ import annotations
